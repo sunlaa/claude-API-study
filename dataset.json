@@ -1,0 +1,14 @@
+[
+  {
+    "task": "Parse an AWS S3 bucket name from an S3 URI in the format 's3://bucket-name/key/path'",
+    "format": "regex"
+  },
+  {
+    "task": "Create a JSON CloudFormation template snippet for an AWS Lambda IAM execution role with basic S3 read permissions",
+    "format": "json"
+  },
+  {
+    "task": "Write a Python function that takes an AWS EC2 instance ID and returns a formatted string in the pattern 'Instance: i-xxxxxxxxx - Region: us-east-1'",
+    "format": "python"
+  }
+]
